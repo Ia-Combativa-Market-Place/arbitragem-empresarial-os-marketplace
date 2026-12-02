@@ -6,10 +6,10 @@ Plugin para o **advogado de uma parte** — requerente **ou** requerida — em a
 
 ## Instalação pelo marketplace
 
-A distribuição é pelo **marketplace GitHub público**, no modelo da família IA Combativa: `https://github.com/sbroggioadv/arbitragem-empresarial-os-marketplace`.
+A distribuição é pelo **marketplace GitHub público**, no modelo da família IA Combativa: `https://github.com/Ia-Combativa-Market-Place/arbitragem-empresarial-os-marketplace`.
 
 - **Cowork (Claude Desktop):** Personalização (pode aparecer como Customize) → **Plugins** → **+ Adicionar** → **Adicionar marketplace** → **Adicionar de um repositório** → cole a URL acima, deixe *Sincronizar automaticamente* ligado e clique em **Sincronizar**. Depois, em **Plugins › Meus**, localize `arbitragem-empresarial-os` e instale.
-- **Claude Code:** `claude plugin marketplace add sbroggioadv/arbitragem-empresarial-os-marketplace` e `claude plugin install arbitragem-empresarial-os@arbitragem-empresarial-os-marketplace`. No Claude Code os comandos levam o prefixo do plugin, como `/arbitragem-empresarial-os:arbitragem-empresarial-install`.
+- **Claude Code:** `claude plugin marketplace add Ia-Combativa-Market-Place/arbitragem-empresarial-os-marketplace` e `claude plugin install arbitragem-empresarial-os@arbitragem-empresarial-os-marketplace`. No Claude Code os comandos levam o prefixo do plugin, como `/arbitragem-empresarial-os:arbitragem-empresarial-install`.
 - Não instale por upload de ZIP no Cowork nem distribua ZIP do plugin ao cliente como forma de instalação: há histórico de rejeição opaca ("Plugin validation failed") na família. O pacote do produto (manual em PDF e capa) não instala o plugin.
 
 **O plugin não foi testado no Cowork nativo**: foi verificado localmente por linha de comando com casos fictícios. A renderização dos botões e o comportamento no app dependem do ambiente. Se a instalação falhar, registre a mensagem e peça suporte pelo e-mail indicado no manual do produto.

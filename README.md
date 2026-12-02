@@ -8,8 +8,8 @@ Produto vendido sob licença de uso: o código está em repositório público pa
 
 ## Instalação
 
-- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/sbroggioadv/arbitragem-empresarial-os-marketplace` → Sincronizar; depois instale **arbitragem-empresarial-os** em Plugins.
-- **Claude Code:** `claude plugin marketplace add sbroggioadv/arbitragem-empresarial-os-marketplace` e `claude plugin install arbitragem-empresarial-os@arbitragem-empresarial-os-marketplace`.
+- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/Ia-Combativa-Market-Place/arbitragem-empresarial-os-marketplace` → Sincronizar; depois instale **arbitragem-empresarial-os** em Plugins.
+- **Claude Code:** `claude plugin marketplace add Ia-Combativa-Market-Place/arbitragem-empresarial-os-marketplace` e `claude plugin install arbitragem-empresarial-os@arbitragem-empresarial-os-marketplace`.
 
 Instale pela interface do Cowork: a interface e a linha de comando têm listas de marketplace separadas. Não instale por upload de ZIP.
 
